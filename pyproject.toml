@@ -12,7 +12,7 @@ dependencies = [
     "gcsfs==2026.5.0",
     "xarray==2026.4.0",
     "numpy==2.4.6",
-    "fsspec==2026.3.0",
+    "fsspec==2026.6.0",
 ]
 
 [project.optional-dependencies]
